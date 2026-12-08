@@ -24,7 +24,7 @@ Ask once, only for what you cannot find yourself:
 
 | Source | How |
 |---|---|
-| Figma URL | `mcp__Figma__get_metadata` for the frame tree, then `get_design_context` and `get_screenshot` per frame, and `get_variable_defs` for tokens. These give exact values |
+| Figma URL | `mcp__Figma__get_metadata` for the frame tree, scoped to the URL's `node-id` when it has one (the whole file can be a very large tree). Then `get_design_context` and `get_screenshot` per frame, and `get_variable_defs` for tokens. These give exact values. With more than 3 frames, hand each frame's reads to a `haiku` subagent that writes its inventory rows and returns only them, so raw node trees stay out of this context |
 | claude.ai artifact | `Artifact` tool with `action: "read"`. Render it in a browser and capture it like the build |
 | HTML or prototype file | Open it in the browser at the same viewports as the build. Read computed styles the same way |
 | PNG / JPG / PDF | `Read` the file. Values are estimates: mark them `~` and never report a 1–2px difference from an image mock |

@@ -16,8 +16,8 @@
       "description": "Optional companion to quality-gates: a hook that names the right quality-gates skill for the file being edited, once per session. Needs python3."
     },
     {
-      "name": "confluence-diagrams",
-      "source": "./plugins/confluence-diagrams",
+      "name": "doc-diagrams",
+      "source": "./plugins/doc-diagrams",
       "description": "Turns a Confluence page into validated, explorable HTML diagrams through archify, citing the page section behind every node."
     },
     {
